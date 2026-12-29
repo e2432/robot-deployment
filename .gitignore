@@ -1,0 +1,22 @@
+# Local models, camera captures and runtime files
+/models/
+/runs/
+*.bin
+*.pt
+*.pth
+*.safetensors
+*.onnx
+*.png
+*.jpg
+*.jpeg
+*.mp4
+*.avi
+*.bag
+*.jsonl
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+.cache/
+.pytest_cache/
